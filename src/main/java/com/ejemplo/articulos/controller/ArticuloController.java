@@ -10,20 +10,24 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @CrossOrigin(origins = "*") // Permite solicitudes desde cualquier origen (CORS)
-@RestController // Expone métodos como API REST
-@RequestMapping("/api/articulos") // Ruta base
+@RestController // Expone métodos como API REST-> le decimos al "articuloController" que es un controlador, es decir maneja las peticiones http de artículos
+@RequestMapping("/api/articulos") // Ruta base-> desde que dirección accede la gente de front para pedirnos la info o grabar la info (endpoint)
 public class ArticuloController {
 
+	//a traves de la clase servicio creo un objeto, que usa el controlador
     private final ArticuloService articuloService;
 
+    //como no se instancia el servicio (se inyecta), permite que si se quiere cambiar el mismo se pueda hacer, por parametros, por ejemplo con un serivcio
+    //de pruebas con valores harcodeados, para probar el controlador
     @Autowired
     public ArticuloController(ArticuloService articuloService) {
         this.articuloService = articuloService;
     }
 
+    //metodo para listar articulos-> necesario para que el controlador sepa que es lo que le pide el front (todos los metodos de abajo tmb necesarios para el controlador)
     @GetMapping
     public List<Articulo> listar() {
-        return articuloService.listarArticulos();
+        return articuloService.listarArticulos();//le pide al servicio y lo retorna
     }
 
     @GetMapping("/{id}")

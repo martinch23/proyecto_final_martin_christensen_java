@@ -12,9 +12,10 @@ import org.springframework.stereotype.Repository;
 
 //import java.util.List;
 
-// Esta interfaz se conecta con la base de datos y maneja operaciones sobre la entidad Articulo
+// Esta INTERFAZ se conecta con la base de datos y maneja operaciones sobre la entidad Articulo
+//
 @Repository
-public interface ArticuloRepository extends JpaRepository<Articulo, Long> {
+public interface ArticuloRepository extends JpaRepository<Articulo, Long> {//hereda de JPA y no hace nada, ya que los metodos estan en jparepository
 
     // ===============================================
     // 🚀 MÉTODOS CRUD INCLUIDOS AUTOMÁTICAMENTE

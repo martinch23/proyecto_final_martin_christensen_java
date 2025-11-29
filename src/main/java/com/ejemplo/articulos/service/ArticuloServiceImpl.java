@@ -4,7 +4,7 @@ package com.ejemplo.articulos.service;
 import com.ejemplo.articulos.model.Articulo;
 import com.ejemplo.articulos.repository.ArticuloRepository;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Service;
+import org.springframework.stereotype.Service;// para poder decirle a una clase de Java, que es un servicio de Springbot (linea 12)
 
 import java.util.List;
 import java.util.Optional;

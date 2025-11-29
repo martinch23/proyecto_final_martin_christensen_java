@@ -5,7 +5,7 @@ import com.ejemplo.articulos.model.Articulo;
 import java.util.List;
 import java.util.Optional;
 
-// Interfaz que define el contrato del servicio
+// Interfaz que define el contrato del servicio (define los METODOS del servicio de articulos)
 public interface ArticuloService {
     List<Articulo> listarArticulos();
     Optional<Articulo> obtenerArticuloPorId(Long id);

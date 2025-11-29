@@ -3,9 +3,9 @@ package com.ejemplo.articulos.model;
 
 import jakarta.persistence.*;
 
-// Indica que esta clase es una entidad JPA
-@Entity
-@Table(name = "articulo") // Mapea a la tabla "articulo"
+
+@Entity // Indica que esta clase es una entidad JPA
+@Table(name = "articulos") // Mapea a la tabla "articulo"
 public class Articulo {
 
     @Id // Clave primaria
@@ -16,7 +16,8 @@ public class Articulo {
     private Double precio;
     private String imagen;
 
-    public Articulo() {}
+    public Articulo() {}//si o si -> para transformar un objeto de java en JSON
+    
 
     public Articulo(Long id, String nombre, Double precio, String imagen) {
         this.id = id;
